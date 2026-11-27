@@ -1,0 +1,13 @@
+{
+  "versions": [
+    {
+      "_build": "Any build.",
+      "curl_easy_setopt_patterns": [
+        "89 54 24 10 4C 89 44 24 18 4C 89 4C 24 20 48 83 EC 28 48 85 C9 75"
+      ],
+      "curl_easy_cleanup_patterns": [
+        "48 ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? 81 39 AD DB DE C0"
+      ]
+    }
+  ]
+}
